@@ -13,7 +13,7 @@ export default function Header() {
 
         {/* Title */}
         <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900 bg-clip-text text-transparent dark:from-zinc-100 dark:via-zinc-300 dark:to-zinc-100">
-          File<span className="bg-gradient-to-r from-teal-500 to-emerald-500 bg-clip-text text-transparent font-black">Lens</span>
+          Meta<span className="bg-gradient-to-r from-teal-500 to-emerald-500 bg-clip-text text-transparent font-black">Scan</span>
         </h1>
 
         {/* Subtitle */}
